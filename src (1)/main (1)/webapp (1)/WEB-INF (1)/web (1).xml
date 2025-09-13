@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+         xmlns="http://xmlns.jcp.org/xml/ns/javaee" 
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee 
+         http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd" 
+         id="WebApp_ID" 
+         version="4.0">
+
+  <display-name>TestPortal</display-name>
+
+  <welcome-file-list>
+    <welcome-file>index.html</welcome-file>
+    <welcome-file>index.jsp</welcome-file>
+    <welcome-file>index.htm</welcome-file>
+    <welcome-file>default.html</welcome-file>
+    <welcome-file>default.jsp</welcome-file>
+    <welcome-file>default.htm</welcome-file>
+  </welcome-file-list>
+
+  <!-- Test Servlet -->
+  <servlet>
+    <servlet-name>Test</servlet-name>
+    <servlet-class>com.ninfinity.helper.Test</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>Test</servlet-name>
+    <url-pattern>/test</url-pattern>
+  </servlet-mapping>
+
+  <!-- Add Student Servlet -->
+  <servlet>
+    <servlet-name>AddStudent</servlet-name>
+    <servlet-class>com.ninfinity.controller.AddStudent</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>AddStudent</servlet-name>
+    <url-pattern>/AddStudent</url-pattern>
+  </servlet-mapping>
+  
+  <!-- Delete Student Servlet -->
+  
+    <servlet>
+    <servlet-name>DeleteStudent</servlet-name>
+    <servlet-class>com.ninfinity.controller.DeleteStudent</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>DeleteStudent</servlet-name>
+    <url-pattern>/DeleteStudent</url-pattern>
+  </servlet-mapping>
+  
+  
+  
+  
+  
+  
+  
+
+  <!-- Schedule Test Servlet -->
+ <servlet>
+    <servlet-name>AddScheduledTest</servlet-name>
+    <servlet-class>com.ninfinity.controller.AddScheduledTest</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>AddScheduledTest</servlet-name>
+    <url-pattern>/AddScheduledTest</url-pattern>
+</servlet-mapping>
+	<!-- Schedule Test Servlet -->
+	
+	
+ <!-- Schedule Test Servlet -->
+ <servlet>
+    <servlet-name>DeleteScheduledTest</servlet-name>
+    <servlet-class>com.ninfinity.controller.DeleteScheduledTest</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>DeleteScheduledTest</servlet-name>
+    <url-pattern>/DeleteScheduledTest</url-pattern>
+</servlet-mapping>
+	<!-- Schedule Test Servlet -->	
+	
+	
+	
+	
+	
+	
+	
+	
+	  <!-- begin Test Servlet -->
+ <servlet>
+    <servlet-name>BeginTest</servlet-name>
+    <servlet-class>com.ninfinity.controller.BeginTest</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>BeginTest</servlet-name>
+    <url-pattern>/BeginTest</url-pattern>
+</servlet-mapping>
+ <!-- begin Test Servlet -->
+ 
+ 
+ 
+ 
+ 	  <!-- begin Test Servlet -->
+ <servlet>
+    <servlet-name>TestQuestions</servlet-name>
+    <servlet-class>com.ninfinity.controller.TestQuestions</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>TestQuestions</servlet-name>
+    <url-pattern>/TestQuestions</url-pattern>
+</servlet-mapping>
+ <!-- begin Test Servlet -->
+ 
+ 
+ <!-- LOgin Validate -->
+ <servlet>
+    <servlet-name>LoginValidate</servlet-name>
+    <servlet-class>com.ninfinity.controller.LoginValidate</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>LoginValidate</servlet-name>
+    <url-pattern>/LoginValidate</url-pattern>
+</servlet-mapping>
+ <!-- LOgin Validate -->
+ 
+   <!-- LOgin Validate -->
+ <servlet>
+    <servlet-name>NavigateQuestions</servlet-name>
+    <servlet-class>com.ninfinity.controller.NavigateQuestions</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>NavigateQuestions</servlet-name>
+    <url-pattern>/NavigateQuestions</url-pattern>
+</servlet-mapping>
+ <!-- LOgin Validate -->
+ 
+  <!-- LOgin Validate -->
+ <servlet>
+    <servlet-name>SubmitTest</servlet-name>
+    <servlet-class>com.ninfinity.controller.SubmitTest</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>SubmitTest</servlet-name>
+    <url-pattern>/SubmitTest</url-pattern>
+</servlet-mapping>
+ <!-- LOgin Validate -->
+ 
+ 
+ 
+ <!-- Logoutt -->
+ <servlet>
+    <servlet-name>Logout</servlet-name>
+    <servlet-class>com.ninfinity.controller.Logout</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>Logout</servlet-name>
+    <url-pattern>/Logout</url-pattern>
+</servlet-mapping>
+	<!-- Logout -->
+ 
+ 
+ 
+  <!-- Logoutt -->
+ <servlet>
+    <servlet-name>Certificate</servlet-name>
+    <servlet-class>com.ninfinity.controller.Certificate</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>Certificate</servlet-name>
+    <url-pattern>/Certificate</url-pattern>
+</servlet-mapping>
+	<!-- Logout -->
+</web-app>
